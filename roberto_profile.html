@@ -745,18 +745,6 @@ techItems.forEach((el, i) => {
   </div>
 </div>
 
-<script>
-function openQRModal(){document.getElementById('qr-overlay').classList.add('open');document.body.style.overflow='hidden';}
-function closeQRModal(){document.getElementById('qr-overlay').classList.remove('open');document.body.style.overflow='';}
-function handleQROverlay(e){if(e.target===document.getElementById('qr-overlay'))closeQRModal();}
-function switchQRTab(name){
-  document.querySelectorAll('.qr-tab').forEach(t=>t.classList.remove('active'));
-  document.querySelectorAll('.qr-panel').forEach(p=>p.classList.remove('active'));
-  document.getElementById('qtab-'+name).classList.add('active');
-  document.getElementById('qpanel-'+name).classList.add('active');
-}
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeQRModal();});
-</script>
 
 <script src="lexicon-link.js" defer></script>
 
